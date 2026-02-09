@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>ZOSTANIESZ MOJĄ WALENTYNKĄ?</title>
+  <style>
+    body {
+      font-family: 'Arial Black', Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #fff;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+
+    p {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+
+    button {
+      font-size: 22px;
+      padding: 15px 35px;
+      margin: 10px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .yes {
+      background: #ff2e63;
+      color: white;
+    }
+
+    .no {
+      background: #555;
+      color: white;
+    }
+
+    .result {
+      font-size: 50px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>💖 WAŻNE PYTANIE 💖</h1>
+
+  <p>
+    CZY ZGODZISZ SIĘ  
+    ZOSTAĆ  
+    MOJĄ WALENTYNKĄ?
+  </p>
+
+  <button class="yes" onclick="yes()">TAK, OCZYWIŚCIE 😍</button>
+  <button class="no" onclick="no()">NIE… ALE TROCHĘ ŻAL 😅</button>
+
+  <div id="result" class="result"></div>
+</div>
+
+<script>
+  function yes() {
+    document.getElementById("result").innerHTML =
+      "😍🎉 YEEEEAAAH!!! 🎉😍<br>💘 NAJLEPSZA WALENTYNKA NA ŚWIECIE 💘";
+  }
+
+  function no() {
+    document.getElementById("result").innerHTML =
+      "😢💔<br>OK… ALE I TAK JESTEŚ SUPER 💕";
+  }
+</script>
+
+</body>
+</html>
